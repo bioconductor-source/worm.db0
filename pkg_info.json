@@ -1,0 +1,8 @@
+{
+  "filename": "worm.db0_3.22.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "worm.db0",
+  "source_ver": "src/contrib/worm.db0_3.22.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/worm.db0_3.22.0.tar.gz",
+  "version": "3.22.0"
+}
